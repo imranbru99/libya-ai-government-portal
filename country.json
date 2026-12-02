@@ -1,0 +1,565 @@
+{
+  "name": "Libya",
+  "slug": "libya",
+  "iso2": "LY",
+  "accent": "#239E46",
+  "capital": "Tripoli",
+  "officialName": "State of Libya",
+  "tagline": "Tripoli GNU desks, with the rival eastern administration described as it is",
+  "population": "≈7 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Health and education steps named for the Tripoli Government of National Unity",
+    "A plain statement that Benghazi and the east sit under a rival cabinet",
+    "Municipality routing for Tripoli, Misrata, and Zawiya"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "interior",
+    "finance",
+    "oil-gas",
+    "social-affairs"
+  ],
+  "nationalFocus": "Showing which Tripoli GNU ministry holds a file, and saying when the eastern rival administration is the one a resident will actually meet.",
+  "geo": {
+    "levels": [
+      "Municipality",
+      "Branch",
+      "Mahalla"
+    ],
+    "regions": [
+      {
+        "name": "Tripoli",
+        "districts": [
+          {
+            "name": "Central Tripoli",
+            "areas": [
+              "Martyrs Square",
+              "Dahra",
+              "Andalus"
+            ]
+          },
+          {
+            "name": "Hay Al-Andalus",
+            "areas": [
+              "Gargaresh",
+              "Hay Al-Andalus",
+              "Janzour edge"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Misrata",
+        "districts": [
+          {
+            "name": "Misrata City",
+            "areas": [
+              "Qasr Ahmed",
+              "Ghiran",
+              "Rebat"
+            ]
+          },
+          {
+            "name": "Zliten",
+            "areas": [
+              "Zliten",
+              "Souq al-Thulatha",
+              "Majer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zawiya",
+        "districts": [
+          {
+            "name": "Zawiya",
+            "areas": [
+              "Zawiya Center",
+              "Harsha",
+              "Sabratha road"
+            ]
+          },
+          {
+            "name": "Sabratha",
+            "areas": [
+              "Sabratha",
+              "Dahman",
+              "Airport"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Benghazi",
+        "districts": [
+          {
+            "name": "Benghazi",
+            "areas": [
+              "Al-Sabri",
+              "Al-Berka",
+              "Al-Lithi"
+            ]
+          },
+          {
+            "name": "Al-Marj",
+            "areas": [
+              "Al-Marj",
+              "Teka",
+              "Jardas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bayda",
+        "districts": [
+          {
+            "name": "Bayda",
+            "areas": [
+              "Bayda Center",
+              "Al-Bilal",
+              "Massah"
+            ]
+          },
+          {
+            "name": "Shahat",
+            "areas": [
+              "Shahat",
+              "Susa",
+              "Al-Qubah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sabha",
+        "districts": [
+          {
+            "name": "Sabha",
+            "areas": [
+              "Al-Manshia",
+              "Al-Jadid",
+              "Souq"
+            ]
+          },
+          {
+            "name": "Murzuq",
+            "areas": [
+              "Murzuq",
+              "Traghan",
+              "Qatrun"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Transitional and divided state. The Government of National Unity sits in Tripoli. A rival Government of National Stability claims authority from the east with Khalifa Haftar's forces.",
+  "executive": "Mohamed al-Menfi chairs the Presidential Council. Abdul Hamid Dbeibeh is prime minister of the Government of National Unity in Tripoli. The House of Representatives and Khalifa Haftar back a rival cabinet whose acting prime minister is listed as Osama Hammad. Verified 2 December 2026. This portal describes the GNU ministries that administer services from Tripoli and says plainly that the east is contested.",
+  "repoDescription": "Libya citizen desk for the Tripoli Government of National Unity under Abdul Hamid Dbeibeh, with the rival eastern administration described as contested.",
+  "sources": [
+    "https://pm.gov.ly/",
+    "https://en.wikipedia.org/wiki/Government_of_National_Unity_(Libya)"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The GNU Ministry of Health in Tripoli runs public hospitals and medical supply for areas the Government of National Unity administers.",
+      "services": [
+        {
+          "name": "Public hospital file in Tripoli",
+          "description": "A patient opens a file at a Tripoli public hospital under the GNU health ministry Residents of Libya file this with Ministry of Health."
+        },
+        {
+          "name": "Medical supply request",
+          "description": "A hospital asks the Tripoli supply channel for a missing medicine Residents of Libya file this with Ministry of Health."
+        },
+        {
+          "name": "Vaccination card",
+          "description": "A clinic updates a child's vaccination card Residents of Libya file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts Public hospital file in Tripoli when the applicant lives outside the main city",
+        "A Medical supply request file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public hospital file in Tripoli packet, matching the civil identity record.",
+        "Scan Medical supply request supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public hospital file in Tripoli",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a Tripoli public hospital under the GNU health ministry Residents of Libya file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public hospital file in Tripoli form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public hospital file in Tripoli at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The GNU Ministry of Education runs public schools in the areas the Tripoli government administers.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Libya file this with Ministry of Education."
+        },
+        {
+          "name": "Examination certificate",
+          "description": "A pupil requests a secondary examination certificate Residents of Libya file this with Ministry of Education."
+        },
+        {
+          "name": "School transfer paper",
+          "description": "A family moving cities asks for the school transfer paper Residents of Libya file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts Public school place when the applicant lives outside the main city",
+        "A Examination certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan Examination certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Libya file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The GNU Interior Ministry issues civil status papers in the west. Eastern offices may issue a different stamp.",
+      "services": [
+        {
+          "name": "Civil status extract",
+          "description": "A person requests a civil status extract from the Tripoli civil registry Residents of Libya file this with Ministry of Interior."
+        },
+        {
+          "name": "National number card",
+          "description": "Citizens apply for the national number card where the GNU office is open Residents of Libya file this with Ministry of Interior."
+        },
+        {
+          "name": "Passport file in Tripoli",
+          "description": "An applicant files a passport request at the Tripoli passport office Residents of Libya file this with Ministry of Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts Civil status extract when the applicant lives outside the main city",
+        "A National number card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Passport file in Tripoli after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil status extract packet, matching the civil identity record.",
+        "Scan National number card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil status extract",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests a civil status extract from the Tripoli civil registry Residents of Libya file this with Ministry of Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil status extract form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil status extract at Ministry of Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The GNU Ministry of Finance pays public salaries it controls and collects revenue in the west.",
+      "services": [
+        {
+          "name": "Public salary inquiry",
+          "description": "A public employee asks which Tripoli finance channel holds a salary Residents of Libya file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax file",
+          "description": "A business opens a tax file with the Tripoli finance office Residents of Libya file this with Ministry of Finance."
+        },
+        {
+          "name": "Customs paper at a western port",
+          "description": "An importer asks which customs paper Misrata or Tripoli port requires Residents of Libya file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts Public salary inquiry when the applicant lives outside the main city",
+        "A Tax file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs paper at a western port after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public salary inquiry packet, matching the civil identity record.",
+        "Scan Tax file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public salary inquiry",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A public employee asks which Tripoli finance channel holds a salary Residents of Libya file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public salary inquiry form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public salary inquiry at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oil-gas",
+      "name": "Ministry of Oil and Gas",
+      "icon": "Factory",
+      "description": "The oil ministry and the National Oil Corporation are central to revenue. Control of sites is politically contested.",
+      "services": [
+        {
+          "name": "NOC contractor badge",
+          "description": "A contractor asks how a National Oil Corporation site badge is issued Residents of Libya file this with Ministry of Oil and Gas."
+        },
+        {
+          "name": "Fuel distribution complaint",
+          "description": "A municipality reports that a fuel allocation did not arrive Residents of Libya file this with Ministry of Oil and Gas."
+        },
+        {
+          "name": "Local content query",
+          "description": "A firm asks which local-content rule the oil ministry is applying Residents of Libya file this with Ministry of Oil and Gas."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts NOC contractor badge when the applicant lives outside the main city",
+        "A Fuel distribution complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Local content query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the NOC contractor badge packet, matching the civil identity record.",
+        "Scan Fuel distribution complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "NOC contractor badge",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A contractor asks how a National Oil Corporation site badge is issued Residents of Libya file this with Ministry of Oil and Gas."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the NOC contractor badge form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge NOC contractor badge at Ministry of Oil and Gas and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-affairs",
+      "name": "Ministry of Social Affairs",
+      "icon": "HandHeart",
+      "description": "The GNU Ministry of Social Affairs handles social support files in Tripoli-administered areas.",
+      "services": [
+        {
+          "name": "Social support application",
+          "description": "A household applies for social support at the Tripoli social affairs office Residents of Libya file this with Ministry of Social Affairs."
+        },
+        {
+          "name": "Widow or disability file",
+          "description": "A family opens a widow or disability file Residents of Libya file this with Ministry of Social Affairs."
+        },
+        {
+          "name": "Displaced family intake",
+          "description": "A displaced household asks which office is accepting files Residents of Libya file this with Ministry of Social Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts Social support application when the applicant lives outside the main city",
+        "A Widow or disability file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Displaced family intake after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social support application packet, matching the civil identity record.",
+        "Scan Widow or disability file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social support application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for social support at the Tripoli social affairs office Residents of Libya file this with Ministry of Social Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social support application form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social support application at Ministry of Social Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local-government",
+      "name": "Ministry of Local Government",
+      "icon": "Landmark",
+      "description": "Local Government works with municipalities that actually deliver many daily services.",
+      "services": [
+        {
+          "name": "Municipal certificate",
+          "description": "A resident asks the municipality for a local certificate Residents of Libya file this with Ministry of Local Government."
+        },
+        {
+          "name": "Building permission",
+          "description": "An owner asks which municipal permission a building needs Residents of Libya file this with Ministry of Local Government."
+        },
+        {
+          "name": "Waste complaint",
+          "description": "A mahalla reports a waste complaint to the municipality Residents of Libya file this with Ministry of Local Government."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts Municipal certificate when the applicant lives outside the main city",
+        "A Building permission file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Waste complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Municipal certificate packet, matching the civil identity record.",
+        "Scan Building permission supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Municipal certificate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident asks the municipality for a local certificate Residents of Libya file this with Ministry of Local Government."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Municipal certificate form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Municipal certificate at Ministry of Local Government and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economy-trade",
+      "name": "Ministry of Economy and Trade",
+      "icon": "Briefcase",
+      "description": "Economy and Trade registers companies in the areas the GNU commercial registry covers.",
+      "services": [
+        {
+          "name": "Commercial registry filing",
+          "description": "A company files at the commercial registry in Tripoli Residents of Libya file this with Ministry of Economy and Trade."
+        },
+        {
+          "name": "Import licence query",
+          "description": "An importer asks which licence the economy ministry requires Residents of Libya file this with Ministry of Economy and Trade."
+        },
+        {
+          "name": "Price inspection",
+          "description": "A shop asks about a price inspection Residents of Libya file this with Ministry of Economy and Trade."
+        }
+      ],
+      "commonIssues": [
+        "In Libya, which counter accepts Commercial registry filing when the applicant lives outside the main city",
+        "A Import licence query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Price inspection after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Commercial registry filing packet, matching the civil identity record.",
+        "Scan Import licence query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Commercial registry filing",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A company files at the commercial registry in Tripoli Residents of Libya file this with Ministry of Economy and Trade."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Commercial registry filing form must match the identity document Libya already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Commercial registry filing at Ministry of Economy and Trade and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
